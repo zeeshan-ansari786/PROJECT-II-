@@ -1,0 +1,52 @@
+<!-- 3. Write appropriate HTML-JavaScript-jQuery code for the following requirements:
+a. Create three HTML elements of different types and different CSS style class. 
+When an HTML button is clicked, a jQuery code should
+i. print an element-name that contains a specified class.
+ii. toggle a specified class when an element is clicked. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3: View element class</title>
+    <script src="jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function()
+    {
+         $('#d1').click(function()
+        {
+             var element = $('#d1').attr('class');
+             alert("div class :"+element);
+        });
+
+        $('#p1').click(function()
+        {
+             var element1 = $('#p1').attr('class');
+             alert("  paragraph class :"+element1);
+        });
+
+        $('#l1').click(function()
+        {
+             var element2 = $('#l1').attr('class');
+             alert("label class :"+element2);
+        });
+
+        $('#btn').click(function()
+    {
+        var element = $('#d1').attr('class');
+        var element1 = $('#p1').attr('class');
+        var element2 = $('#l1').attr('class');
+        alert("div class :"+element+"  paragraph class :"+element1+"  label class :"+element2);
+    });
+    });
+    </script>
+</head>
+<body>
+    <div id="d1" class="master">Hello i am div......!</div>
+    <p id="p1" class="teacher">hello i am paragraph........!</p>
+    <label id="l1" class="shikshak">hello i am label</label>
+    <br><br>
+    <button type="submit" id="btn">show the class...</button>
+</body>
+</html>

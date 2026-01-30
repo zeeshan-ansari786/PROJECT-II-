@@ -1,0 +1,53 @@
+<!-- 2. Write appropriate HTML-JavaScript-jQuery code for the following requirements:
+a. Write HTML code to create three HTML paragraphs of different types and 
+background colors. When an HTML button is clicked, a jQuery code should print 
+background color of each element.
+b. Write HTML code to create three HTML elements of different types and sizes. 
+When an HTML button is clicked, a jQuery code should print size of each element. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2: jQuery Manipulation</title>
+    <script src="jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function()
+    {
+        $('#btnsub').click(function()
+        {
+            var he1 =$('#h1').attr("style");
+            var he2 =$('#h2').attr("style");
+            var he3 =$('#h3').attr("style");
+            // $("#p1").css({'font-size': '50px'});
+            // var p = $("#p1").
+            $('#result').html("<br><br>Header 1:"+he3+"<br><br>Header 2:"+he2+"<br><br>Header 3:"+he1);
+        });
+        $('#btnsheowsiz').click(function()
+        {
+            var para1 =$('#h1').height()+"X"+$('#h1').width();
+            var para2 =$('#h2').height()+"X"+$('#h2').width();
+            var para3 =$('#h3').height()+"X"+$('#h2').width();
+            $('#result2').html("<br><br>Header 1:"+para3+"<br><br>Header 2:"+para2+"<br><br>Header 3:"+para1);
+        });
+        
+    });
+    </script>
+</head>
+<body>
+    <div><h3 id="h1" style="background-color: antiquewhite; ">this is header 3 types of paragraph</h3></div>
+    <div><h2 id="h2" style="background-color:burlywood;">this is header 2 types of paragraph</h3></div>
+    <div><h1 id="h3" style="background-color:chartreuse;">this is header 1 types of paragraph</h3></div>
+    <div id="result"></div><br><br>
+
+    <p id="p1" style=" height: 20%; width: 70%;">this is paragraph 1  </p>
+    <p id="p2" style=" height: 25%; width: 60%;">this is paragraph 2  </p>
+    <p id="p3" style=" height: 30%; width: 50%;">this is paragraph 3 </p>
+
+    <div id="result2"></div><br><br>
+
+    <button type="submit" id="btnsub" >Show Color</button>
+    <button type="submit" id="btnsheowsiz" >Show Size</button>
+</body>
+</html>
